@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>hotel-verdealle.net/fundador</title>
+  <style>
+    body {
+      background: #03080f;
+      color: #8dffcc;
+      font-family: "Courier New", monospace;
+      padding: 40px;
+    }
+    .terminal {
+      max-width: 900px;
+      margin: auto;
+      border: 1px solid #3affb0;
+      padding: 30px;
+      box-shadow: 0 0 35px #1aff6a;
+    }
+    h1, h2 {
+      color: #b6ffe3;
+      letter-spacing: 2px;
+    }
+    .log {
+      margin-top: 25px;
+      padding: 15px;
+      border-left: 4px solid #3affb0;
+      background: rgba(0,255,180,0.05);
+      white-space: pre-wrap;
+    }
+    .redacted {
+      background: #000;
+      color: #000;
+      padding: 0 5px;
+    }
+    .glitch {
+      animation: glitch 1s infinite;
+    }
+    @keyframes glitch {
+      0% { opacity: 1; }
+      50% { opacity: 0.6; }
+      100% { opacity: 1; }
+    }
+    button {
+      margin-top: 20px;
+      background: transparent;
+      color: #8dffcc;
+      border: 1px solid #8dffcc;
+      padding: 10px 20px;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #3affb0;
+      color: #03080f;
+    }
+  </style>
+</head>
+<body><div id="lock" class="terminal">
+  <h1>ACESSO RESTRITO</h1>
+  <p class="glitch">AUTENTICAÇÃO NECESSÁRIA</p>
+  <input id="senha" type="password" placeholder="SENHA" style="background:#000;color:#6aff9d;border:1px solid #3affb0;padding:10px;width:100%;font-family:inherit;" />
+  <button onclick="verificar()">ENTRAR</button>
+  <p id="erro" class="glitch hidden">SENHA INVÁLIDA</p>
+</div><div id="conteudo" class="terminal hidden"><h1>ARQUIVO CONFIDENCIAL – FUNDADOR</h1>
+<p class="glitch">ACESSO NÃO AUTORIZADO DETECTADO</p><div class="log">
+NOME: <span class="redacted">██████████</span><br>
+NACIONALIDADE: ESTADUNIDENSE<br>
+OCUPAÇÃO ANTERIOR: MILITAR (FORÇAS AÉREAS)<br>
+TRANSFERÊNCIA PARA O BRASIL: 1995<br>
+LOCAL: ITUPEVA – SP
+</div><div class="log">
+RELATO HISTÓRICO:Após registros não oficiais do evento conhecido como "NOITE DOS ÓVNIS", o indivíduo solicitou baixa antecipada.
+
+Demonstrava obsessão por comunicação extraterrestre, alegando que "o contato não viria do céu, mas do medo".
+
+Investiu recursos próprios na construção do HOTEL VERDEALLE.
+
+O prédio foi projetado com interferências eletromagnéticas deliberadas.
+
+</div><div class="log">
+INSTALAÇÃO ESPECIAL:NOME NÃO OFICIAL: SALA DO PÂNICO LOCALIZAÇÃO: SUBSOLO – NÍVEL -2
+
+Descrição:
+
+Isolamento acústico total
+
+Revestimento metálico
+
+Emissores de frequência desconhecida
+
+Câmeras sem registro visual confiável
+
+
+Objetivo declarado: "Criar o estado mental ideal para o contato"
+
+</div><div class="log glitch">
+RESULTADO:O contato foi estabelecido.
+
+Não respondeu a sinais. Não utilizou linguagem.
+
+A presença era reativa ao medo.
+
+"Ela não vem de fora. Ela vem de dentro."
+
+</div><div class="log">
+CONSEQUÊNCIAS:O fundador tentou selar a sala. Tentou destruir os equipamentos. Tentou abandonar o hotel.
+
+Nenhuma tentativa foi bem-sucedida.
+
+Última anotação encontrada:
+
+"Se alguém ler isto: não entrem na sala. Ela já sabe que vocês existem."
+
+</div><button onclick="revelar()">ACESSAR REGISTRO FINAL</button>
+
+<div id="final" class="log hidden glitch">
+REGISTRO FINAL – ÁUDIO TRANSCRITO— Ela respondeu. — Não às perguntas. — Mas ao pânico. — E agora o prédio inteiro escuta.
+
+HOTEL VERDEALLE NÃO É UM HOTEL. É UM FAROL.
+
+</div></div><script>
+function revelar() {
+  document.getElementById('final').classList.remove('hidden');
+}
+function verificar() {
+  const s = document.getElementById('senha').value.trim();
+  if (s === '9AITUPEVA') {
+    document.getElementById('lock').classList.add('hidden');
+    document.getElementById('conteudo').classList.remove('hidden');
+  } else {
+    document.getElementById('erro').classList.remove('hidden');
+  }
+}
+</script><!--
+PISTAS OCULTAS:
+- NOITE DOS OVNIS
+- ITUPEVA
+- SALA DO PANICO
+- MEDO COMO LINGUAGEM
+--></body>
+</html>
